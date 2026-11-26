@@ -5,6 +5,8 @@ title: Glossary
 
 There are good number of resources on the Internet that give provide a glossary for the Computer Science/Programming related terms:
 
+- [Non-Technical's Glossary](https://nontechnical.dev/) for technical terms explained for non-technical folks, by [@cathrynlavery](https://x.com/cathrynlavery)
+
 - [AI Terms Glossary](https://www.expert.ai/glossary-of-ai-terms/)
 
 - [Cloud Computing Terms](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary)
