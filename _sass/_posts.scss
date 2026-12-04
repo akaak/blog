@@ -46,6 +46,29 @@
   margin: 0 .35rem;
 }
 
+// Date + open-in-new-tab icon on the micro index page
+.micro-post-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -.5rem;
+  margin-bottom: 1rem;
+
+  .post-date {
+    display: inline;
+    margin: 0;
+  }
+}
+
+.micro-permalink {
+  display: inline-flex;
+  color: var(--color-muted);
+
+  &:hover {
+    color: var(--color-text-strong);
+  }
+}
+
 
 // Photo list
 .photo-list {
