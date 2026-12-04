@@ -64,4 +64,3 @@ pages_list:
   Categories: '/categories'
   Micro: '/micro'
   Photos: '/photos'
-  Feed: '/atom.xml'
