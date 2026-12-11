@@ -13,6 +13,10 @@ Blog's static site built using [Jekyll](https://jekyllrb.com/) and Github [Pages
 
 `$ jekyll serve --baseurl ''`
 
+To also preview drafts (`_drafts/`) and future-dated posts, add `--drafts` and/or `--future`:
+
+`$ jekyll serve --baseurl '' --drafts --future`
+
 
 Trigger build...
 

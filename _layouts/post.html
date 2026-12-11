@@ -30,7 +30,9 @@ layout: default
 
 {% assign related = "" | split: "" %}
 {% for category in page.categories %}
-  {% assign related = related | concat: site.categories[category] %}
+  {% if site.categories[category] %}
+    {% assign related = related | concat: site.categories[category] %}
+  {% endif %}
 {% endfor %}
 {% assign related = related | where_exp: "item", "item.url != page.url" | uniq | sort: "date" | reverse %}
 
